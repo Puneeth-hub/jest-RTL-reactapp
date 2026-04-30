@@ -23,7 +23,7 @@ describe('Counter App', () => {
     test('reset count on click', () => {
         render(<App/>); 
         const incrementButton = screen.getByText("Incrase"); 
-        const resetButton = screen.getByText("Reset"); 
+        const resetButton = screen.getByText("Resets"); 
         fireEvent.click(incrementButton)
     })
 
